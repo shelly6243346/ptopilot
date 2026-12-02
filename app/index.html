@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PTO Pilot app — sample workspace</title>
+  <meta name="description" content="Sample workspace for PTO Pilot. Fictional solar jobs, packet check, drafts, and jurisdiction playbooks. Nothing is sent.">
+  <meta name="theme-color" content="#0c1c2e">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,560&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="sample-banner"><strong>SAMPLE DATA.</strong> Fictional homeowners, shop, AHJs, and utilities. Approving a draft only marks it on this device. Nothing is submitted or sent.</p>
+  <p id="storage-note" class="storage-note" hidden></p>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="../index.html">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="11" fill="#E9A21A"/>
+          <circle cx="20" cy="14.5" r="5" fill="#0C1C2E"/>
+          <path d="M8 28 20 18.5 32 28" fill="none" stroke="#0C1C2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M14 31.5h12" stroke="#0F6B66" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">PTO <em>Pilot</em></span>
+      </a>
+      <p class="shop-name" id="shop-label">Hearthline Solar <span>Sample shop</span></p>
+      <div class="header-actions">
+        <a href="../index.html">Marketing site</a>
+        <button type="button" class="btn btn-quiet" id="reset-open">Reset sample data</button>
+      </div>
+    </header>
+    <div class="app-body">
+      <nav class="sidenav" aria-label="Workspace">
+        <a href="#/dashboard" data-view="dashboard">Dashboard</a>
+        <a href="#/pipeline" data-view="pipeline">Pipeline</a>
+        <a href="#/drafts" data-view="drafts">Drafts <span id="count-drafts" class="count">0</span></a>
+        <a href="#/playbooks" data-view="playbooks">Playbook</a>
+        <a href="#/inbox" data-view="inbox">Crew inbox <span id="count-inbox" class="count">0</span></a>
+        <div class="sidenav-foot">
+          <a href="../privacy.html">Privacy</a>
+          <a href="../terms.html">Terms</a>
+        </div>
+      </nav>
+      <main id="main" tabindex="-1">
+        <p>Loading the sample workspace…</p>
+      </main>
+    </div>
+  </div>
+  <div id="drawer-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="live" class="sr-only" role="status" aria-live="polite"></div>
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <h2 id="reset-title">Reset sample data?</h2>
+    <p>This restores the fictional jobs, packet results, draft approvals, playbook notes, and crew inbox filings stored in this browser. Waitlist signups on the marketing page stay as they are.</p>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-line" data-action="cancel-reset" autofocus>Cancel</button>
+      <button type="button" class="btn btn-danger" data-action="confirm-reset">Reset sample data</button>
+    </div>
+  </dialog>
+  <noscript>
+    <p class="noscript">JavaScript is required to run this sample workspace. When it is on, edits stay in this browser.</p>
+  </noscript>
+  <script src="data.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

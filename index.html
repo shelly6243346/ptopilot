@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PTO Pilot — paperwork autopilot for residential solar installers</title>
+  <meta name="description" content="PTO Pilot keeps one job file for small residential solar and battery installers, checks permit and interconnection packets before submission, and drafts follow-ups a human approves.">
+  <meta name="theme-color" content="#0c1c2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,560&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <noscript>
+    <p class="noscript">JavaScript is off, so the waitlist cannot be saved in this browser. You can still read the page and open the sample app.</p>
+  </noscript>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <rect width="40" height="40" rx="11" fill="#E9A21A"/>
+        <circle cx="20" cy="14.5" r="5" fill="#0C1C2E"/>
+        <path d="M8 28 20 18.5 32 28" fill="none" stroke="#0C1C2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M14 31.5h12" stroke="#0F6B66" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">PTO <em>Pilot</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#problem">Problem</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="app/index.html">Sample app</a>
+      <a class="btn btn-amber" href="#waitlist">Join the waitlist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">For 2–30 person solar and battery shops</p>
+          <h1>From signed contract to Permission to Operate.</h1>
+          <p class="lede">PTO Pilot is the project-paperwork autopilot for residential solar and battery installers. One job file. A packet check before you submit. Every AHJ and utility stage in view. Follow-ups drafted for a person on your team to approve.</p>
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="app/index.html">Open the sample app</a>
+            <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+          </div>
+          <p class="hero-note">No install. Opens in the browser. The sample workspace and the waitlist stay on this device.</p>
+        </div>
+        <aside class="hero-preview" aria-label="Illustration of a job file in PTO Pilot">
+          <div class="preview-top">
+            <div class="preview-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="preview-label">Sample job file</p>
+          </div>
+          <div class="preview-job">
+            <h2>James Brooks</h2>
+            <p class="preview-meta">1400 Ridge Road, Redbird County · 10.4 kW with a battery</p>
+            <div class="chips">
+              <span class="chip chip-stage">Interconnection submitted</span>
+              <span class="chip">18 days in stage</span>
+              <span class="chip chip-risk">At risk</span>
+            </div>
+            <p class="preview-label">Packet check</p>
+            <ul class="preview-issues">
+              <li>Unsigned customer authorization</li>
+              <li>Inverter model on the single-line diagram differs from the spec sheet</li>
+            </ul>
+            <div class="preview-draft">
+              <p class="preview-label">Draft for approval</p>
+              <p>Hi James, Harbor &amp; Ridge Power has the application. Please leave the system off until we confirm Permission to Operate.</p>
+              <div class="fake-actions" aria-hidden="true"><span>Approve</span><span>Edit</span></div>
+            </div>
+          </div>
+          <p class="preview-footnote">Illustration with fictional sample data. The working board is in the sample app. Approve there only marks the draft on your device.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="problem">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color: var(--amber-deep)">The stretch after the sale</p>
+          <h2>The job is sold. The paperwork can still send it backward.</h2>
+          <p class="section-intro">A homeowner signature starts a second project: the local authority having jurisdiction, the inspection, the utility interconnection, the meter swap, and Permission to Operate. PTO Pilot is built for that second project.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h9l3 3v13H6z"/><path d="M15 4v3h3M8 12h8M8 16h5"/></svg>
+            </div>
+            <h3>Incomplete packets return to the queue</h3>
+            <p>A missing single-line diagram, an inverter model that does not match the spec sheet, or an unsigned customer authorization is enough for an interconnection application to be sent back. The crew and the homeowner wait on a file the office could have checked.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5M4 19h16"/><path d="M8 15v-3M12 15V8M16 15v-5"/></svg>
+            </div>
+            <h3>Every desk keeps a different rulebook</h3>
+            <p>Cities, counties, and utilities do not share one checklist. A lot of the rules that actually decide a file live in a coordinator’s notes. Shops end up keeping their own database of how each AHJ and each utility behaves.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v5l3 2"/></svg>
+            </div>
+            <h3>Another truck roll, another phone call</h3>
+            <p>Inspection windows get missed. Meter swaps wait on a clean interconnection packet, often through a portal such as PowerClerk. Meanwhile the homeowner calls again to ask when they can turn the system on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="principle" aria-label="Product principle">
+      <div class="wrap">
+        <p>A human approves every outbound message and every submission.</p>
+        <span>Drafts are prepared from the job file. In this demo, Approve only stores a mark on your device. Nothing is emailed or filed.</span>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color: var(--amber-deep)">What the office gets</p>
+          <h2>One job file that knows where the packet is stuck.</h2>
+          <p class="section-intro">Built for the coordinator who currently runs permits and interconnection from an inbox, a spreadsheet, and memory.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            </div>
+            <h3>One job file after the signature</h3>
+            <p>Homeowner, address, system size, battery, AHJ, and utility stay together. The stage is visible from Signed through Permission to Operate, with days in stage on every card.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <h3>Packet check before you submit</h3>
+            <p>The checklist flags a missing single-line diagram, an unsigned customer authorization, and equipment that does not match — including an inverter model on the diagram that differs from the spec sheet.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            </div>
+            <h3>Stages, by AHJ and utility</h3>
+            <p>The board shows Signed, Design, Permit submitted, Permit approved, Installed, Inspection, Interconnection submitted, and PTO granted. Jobs past a sample time limit, or with a blocking packet issue, are flagged at risk.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 6h14v10H5z"/><path d="M8 18h8M12 16v2"/></svg>
+            </div>
+            <h3>Drafts a person approves</h3>
+            <p>Follow-ups to the AHJ or the utility, and a homeowner status note, are written from the job file. Approve, edit, or discard. Approval is local. Nothing is sent.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Crew drops, filed to the job</h3>
+            <p>A photo note or a voice transcript from the driveway is matched to the homeowner or the address and filed onto that job. The office still sees the words and decides what to do.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h11a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2V6a2 2 0 0 1 2-2z"/></svg>
+            </div>
+            <h3>A playbook for local rules</h3>
+            <p>Requirements and office notes sit next to the jurisdiction that uses them. The sample playbook is fictional and labeled as sample, the way a shop’s private AHJ database would be.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How it works</p>
+          <h2>Four steps between the contract and the day they can turn it on.</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <p class="step-num">01</p>
+            <h3>Open the job file</h3>
+            <p>The day the homeowner signs, the office opens one file: address, kilowatts, battery, AHJ, and utility.</p>
+          </article>
+          <article class="step">
+            <p class="step-num">02</p>
+            <h3>Check the packet</h3>
+            <p>Before the permit or the interconnection goes in, packet check lists what is missing and what disagrees.</p>
+          </article>
+          <article class="step">
+            <p class="step-num">03</p>
+            <h3>Track the stage</h3>
+            <p>Days in stage stay visible. When a desk goes quiet, a follow-up to that AHJ or utility is drafted from the file.</p>
+          </article>
+          <article class="step">
+            <p class="step-num">04</p>
+            <h3>Approve the update</h3>
+            <p>A coordinator approves the homeowner note. Crew photos and voice notes file themselves onto the matching job.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color: var(--amber-deep)">Hypothetical example pricing</p>
+          <h2>Shop-sized tiers, shown as an example.</h2>
+          <p class="section-intro">These three tiers are hypothetical example pricing. They illustrate how a product like this could be packaged. They are not a quote, a checkout, or a current offer. Nothing on this page bills a card.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price">
+            <p class="example-tag">Example tier</p>
+            <h3>Field</h3>
+            <p class="amount">$149 <span>/ month</span></p>
+            <p>For a two-to-five person crew moving the office out of a shared inbox.</p>
+            <ul>
+              <li>Up to 15 active jobs</li>
+              <li>Packet check on every job</li>
+              <li>3 jurisdiction playbooks</li>
+              <li>Homeowner status drafts</li>
+              <li>3 seats</li>
+            </ul>
+            <a class="btn btn-line" href="#waitlist">Join the waitlist</a>
+          </article>
+          <article class="price is-featured">
+            <p class="price-flag">Example of a typical shop</p>
+            <p class="example-tag">Example tier</p>
+            <h3>Shop</h3>
+            <p class="amount">$429 <span>/ month</span></p>
+            <p>For a 6–20 person installer with a dedicated project coordinator.</p>
+            <ul>
+              <li>Up to 80 active jobs</li>
+              <li>AHJ and utility follow-up drafts</li>
+              <li>Crew photo and voice inbox</li>
+              <li>Unlimited playbook notes</li>
+              <li>10 seats</li>
+            </ul>
+            <a class="btn btn-navy" href="#waitlist">Join the waitlist</a>
+          </article>
+          <article class="price">
+            <p class="example-tag">Example tier</p>
+            <h3>Multi-crew</h3>
+            <p class="amount">$960 <span>/ month</span></p>
+            <p>For a 20–30 person shop running more than one crew and more than one utility.</p>
+            <ul>
+              <li>Up to 200 active jobs</li>
+              <li>Shared playbook across crews</li>
+              <li>Office and field role labels</li>
+              <li>Onboarding working session</li>
+              <li>30 seats</li>
+            </ul>
+            <a class="btn btn-line" href="#waitlist">Join the waitlist</a>
+          </article>
+        </div>
+        <p class="price-note">Hypothetical example pricing for illustration only. Not an invoice, a contract, or a live plan. Join the waitlist if you want to hear when a real offer exists. This demo does not send that email.</p>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color: var(--amber-deep)">FAQ</p>
+          <h2>Straight answers before you open the sample.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Does PTO Pilot file the permit or the interconnection? <span class="plus" aria-hidden="true"></span></summary>
+            <p>The product is meant to prepare a complete packet and to track the stage. A future version could connect to AHJ inboxes and to utility portals such as PowerClerk. A person on the team would still approve the submission. This demo does not file anything.</p>
+          </details>
+          <details>
+            <summary>Will the drafts email the homeowner or the city? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Only after someone at the shop approves them, in a future hosted product. In this demo, Approve stores a mark in your browser. Nothing is emailed, uploaded, or sent.</p>
+          </details>
+          <details>
+            <summary>What do crews have to learn? <span class="plus" aria-hidden="true"></span></summary>
+            <p>The intended habit is a photo or a short voice note from the driveway. The sample app shows those drops matching a homeowner or an address and filing onto that job.</p>
+          </details>
+          <details>
+            <summary>We already keep a spreadsheet of AHJ quirks. <span class="plus" aria-hidden="true"></span></summary>
+            <p>That spreadsheet is the playbook. PTO Pilot is meant to keep those notes beside the job that needs them, with a clear label when a jurisdiction in the demo is fictional sample data.</p>
+          </details>
+          <details>
+            <summary>Who is it for? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Residential solar and battery installers of about 2 to 30 people who run their own permit and interconnection paperwork. The buyer is usually the owner or the project coordinator.</p>
+          </details>
+          <details>
+            <summary>Is the pricing real? <span class="plus" aria-hidden="true"></span></summary>
+            <p>No. Field, Shop, and Multi-crew are hypothetical example pricing so you can see how a shop package might look. They are not a current offer.</p>
+          </details>
+          <details>
+            <summary>Where does the waitlist go? <span class="plus" aria-hidden="true"></span></summary>
+            <p>Into local storage on this device. It is not sent to a server, and this demo does not email you. You can confirm that in the success message after you submit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist">
+      <div class="wrap waitlist-grid">
+        <div>
+          <p class="kicker">Waitlist</p>
+          <h2>Tell us about the shop.</h2>
+          <p class="section-intro">Leave a name, an email, the company, and how many installs you run in a month. We save it in this browser so you can see the success state. A hosted product would use a real list. This page does not.</p>
+        </div>
+        <div class="waitlist-card">
+          <form id="waitlist-form" novalidate>
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+            <label for="name">Name
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+            </label>
+            <label for="email">Email
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@company.com">
+            </label>
+            <label for="company">Company
+              <input id="company" name="company" type="text" autocomplete="organization" required maxlength="120">
+            </label>
+            <label for="installs">Number of installs per month
+              <input id="installs" name="installs" type="number" inputmode="numeric" min="0" max="10000" step="1" required>
+            </label>
+            <p class="form-note">All fields are required. Saved locally with the key your browser keeps for this page.</p>
+            <button class="btn btn-navy" type="submit">Join the waitlist</button>
+            <p id="waitlist-count" class="saved-note" hidden></p>
+          </form>
+          <div id="waitlist-success" class="success" hidden role="status">
+            <h3>You’re on the list, <span id="success-name"></span>.</h3>
+            <p id="success-detail"></p>
+            <button class="btn btn-line" type="button" id="add-another">Add another office</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="11" fill="#E9A21A"/>
+          <circle cx="20" cy="14.5" r="5" fill="#0C1C2E"/>
+          <path d="M8 28 20 18.5 32 28" fill="none" stroke="#0C1C2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M14 31.5h12" stroke="#0F6B66" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">PTO <em>Pilot</em></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="app/index.html">Sample app</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p>PTO Pilot is a product demo for residential solar and battery offices. Sample homeowners, AHJs, and utilities in the app are fictional. Not affiliated with any authority having jurisdiction, utility, or PowerClerk.</p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
